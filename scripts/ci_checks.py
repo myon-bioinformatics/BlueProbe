@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AOI_EXPECTED_ID = 1402862784
 AOI_EXPECTED_NWO = "myon-bioinformatics/Aoi"
-LAB_EXPECTED_SHA = "81b1150d633d5c6aaedc893c951c8f584ba877e3"
+LAB_EXPECTED_SHA = "c47dd5c2bb8416eb61f0c44d93aeb39430fe7b91"
 SHA_RE = re.compile(r"[0-9a-f]{40}")
 
 
