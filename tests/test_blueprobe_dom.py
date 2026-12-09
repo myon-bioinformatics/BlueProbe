@@ -773,7 +773,7 @@ def test_combined_resources_reuses_scope_and_preserves_reports(max_records, decl
             actual = blueprobe.observe_resources(capture, declared_urls=declared_urls, max_records=max_records)
     assert scope.call_count == digest.call_count == 1
     assert actual == expected
-    assert actual["references"]["counts"] == {"resolved": 2, "missing": 1}
+    assert actual["references"]["counts"] == {"resolved": 2, "missing": 1, "external_reference": 1}
     assert actual["assets"]["references"] == 3
     assert actual["assets"]["skipped_descendants"] == 1
     assert actual["references"]["complete"] is (max_records != 1)
